@@ -1,0 +1,42 @@
+{
+  "collections": {
+    "offerings": [
+      {
+        "id": "wash",
+        "values": {
+          "title": "A wash",
+          "slug": "wash",
+          "band": "Packages",
+          "position": "01",
+          "note": "The outside, and the wheels.",
+          "price": "Forty pounds",
+          "status": "published"
+        }
+      },
+      {
+        "id": "inside",
+        "values": {
+          "title": "Inside and out",
+          "slug": "inside",
+          "band": "Packages",
+          "position": "02",
+          "note": "The cabin as well. Seats, glass, and the boot.",
+          "price": "Seventy pounds",
+          "status": "published"
+        }
+      },
+      {
+        "id": "day",
+        "values": {
+          "title": "The day",
+          "slug": "day",
+          "band": "Packages",
+          "position": "03",
+          "note": "We keep the car for the day. Paint, wheels, and the cabin.",
+          "price": "A hundred and twenty pounds",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

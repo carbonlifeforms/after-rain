@@ -1,0 +1,11 @@
+title = "After Rain"
+author = "SiteMill"
+source = "https://github.com/carbonlifeforms/after-rain"
+release = "v1.0.0"
+order = 22
+tags = ["trade"]
+screenshots = ["screenshots/home.jpg"]
+
+description = """
+A detailing bay. The packages, and the work shown as the car.
+"""

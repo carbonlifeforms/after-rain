@@ -1,0 +1,57 @@
+{
+  "collections": {
+    "works": [
+      {
+        "id": "bonnet",
+        "values": {
+          "title": "The bonnet",
+          "slug": "bonnet",
+          "year": "2026",
+          "band": "The car",
+          "position": "01",
+          "summary": "Water on the paint, before it is dried.",
+          "image": {
+            "path": "media/be/bea2c561201e648ae1f6d7149972e7eb9ac01714c164ccdd02077a881cf33ad5.jpg",
+            "alt": "Rain on dark green paint."
+          },
+          "body": "Water on the paint, before it is dried.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "wheel",
+        "values": {
+          "title": "The wheel",
+          "slug": "wheel",
+          "year": "2026",
+          "band": "The car",
+          "position": "02",
+          "summary": "The arch and the wheel, still wet.",
+          "image": {
+            "path": "media/18/1855c606b73d0c77fd21f6e35359d255d75fec3b96c533e81a5d2e400d794d70.jpg",
+            "alt": "A washed wheel in the bay."
+          },
+          "body": "The arch and the wheel, still wet.",
+          "status": "published"
+        }
+      },
+      {
+        "id": "cabin",
+        "values": {
+          "title": "The cabin",
+          "slug": "cabin",
+          "year": "2026",
+          "band": "The car",
+          "position": "03",
+          "summary": "Seats vacuumed. Morning in the glass.",
+          "image": {
+            "path": "media/71/719a5274d298802fad54b594bf9bbaab33fcaf05b9b1d92586dde998d06e2c5a.jpg",
+            "alt": "The front seats, vacuumed."
+          },
+          "body": "Seats vacuumed. Morning in the glass.",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

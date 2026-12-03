@@ -1,0 +1,28 @@
+{{ $home := .Site.Plugins.front.home }}
+{{ $offers := .Site.Plugins.offerings.offerings }}
+{{ $works := .Site.Plugins.works.works }}
+<section class="bay">
+  <header>
+    <h1>{{ $home.name }}</h1>
+    <p>{{ $home.line }}</p>
+  </header>
+  <ol class="packages">
+    {{ range $offers }}
+    <li>
+      <a href="{{ .url }}">{{ .title }}</a>
+      <span>{{ .price }}</span>
+      <p>{{ .note }}</p>
+    </li>
+    {{ end }}
+  </ol>
+  <ol class="cars">
+    {{ range $works }}
+    <li>
+      <a href="{{ .url }}">
+        {{ with .image }}<img src="{{ .url }}" alt="{{ .alt }}">{{ end }}
+        <span>{{ .title }}</span>
+      </a>
+    </li>
+    {{ end }}
+  </ol>
+</section>
