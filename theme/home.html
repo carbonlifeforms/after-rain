@@ -2,10 +2,15 @@
 {{ $offers := .Site.Plugins.offerings.offerings }}
 {{ $works := .Site.Plugins.works.works }}
 <section class="bay">
-  <header>
-    <h1>{{ $home.name }}</h1>
-    <p>{{ $home.line }}</p>
-  </header>
+  <div class="hero">
+    {{ with index $works 0 }}
+    {{ with .image }}<img src="{{ .url }}" alt="{{ .alt }}">{{ end }}
+    {{ end }}
+    <header>
+      <h1>{{ $home.name }}</h1>
+      <p>{{ $home.line }}</p>
+    </header>
+  </div>
   <ol class="packages">
     {{ range $offers }}
     <li>

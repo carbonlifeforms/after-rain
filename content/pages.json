@@ -4,8 +4,8 @@
       {
         "id": "bay",
         "values": {
-          "title": "The bay",
-          "slug": "bay",
+          "title": "Booking",
+          "slug": "booking",
           "body": [
             {
               "id": "m0",
@@ -18,7 +18,7 @@
                     "content": [
                       {
                         "type": "text",
-                        "text": "The door is on the side street. Bring the car in the morning. We call when it is ready, which is the same day."
+                        "text": "Bring the car in the morning. We call you the same day when it is ready."
                       }
                     ]
                   },
@@ -27,7 +27,7 @@
                     "content": [
                       {
                         "type": "text",
-                        "text": "We work on one car at a time. If the day is booked, the next open morning is the one we will tell you."
+                        "text": "We work on one car at a time. If the day is booked, we tell you the next open morning."
                       }
                     ]
                   }
